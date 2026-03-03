@@ -1,0 +1,556 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/bc_79_OleksiiMazurenko984/assets/favicon-CKqilQ4w.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Artists Hub</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/modern-normalize/3.0.1/modern-normalize.min.css"
+      integrity="sha512-q6WgHqiHlKyOqslT/lgBgodhd03Wp4BEqKeW6nNtlOY4quzyG3VoQKFrieaCeSnuVseNKRGpGeDU3qPmabCANg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <script type="module" crossorigin src="/bc_79_OleksiiMazurenko984/index.js"></script>
+    <link rel="modulepreload" crossorigin href="/bc_79_OleksiiMazurenko984/assets/vendor-oxP8Dwbs.js">
+    <link rel="stylesheet" crossorigin href="/bc_79_OleksiiMazurenko984/assets/vendor-6n_lVIkd.css">
+    <link rel="stylesheet" crossorigin href="/bc_79_OleksiiMazurenko984/assets/index-DDjhn6Ob.css">
+  </head>
+  <body>
+    <header class="header" id="header">
+  <div class="container">
+    <nav class="header-nav">
+      <a href="./index.html" class="logo">
+        <svg class="logo-company-icon" width="119" height="51">
+          <use href="/bc_79_OleksiiMazurenko984/assets/icons-DSJOWbPK.svg#icon-company-logo"></use>
+        </svg>
+      </a>
+
+      <ul class="menu">
+        <li class="menu-item">
+          <a class="menu-link" href="#artists">Artists</a>
+        </li>
+        <li class="menu-item">
+          <a class="menu-link" href="#about-us">About Us</a>
+        </li>
+        <li class="menu-item">
+          <a class="menu-link" href="#feedback">Reviews</a>
+        </li>
+      </ul>
+
+      <button
+        type="button"
+        class="burger-button"
+        aria-label="Open menu"
+        data-menu-open
+      >
+        <svg
+          class="burger-button-icon"
+          width="48"
+          height="48"
+          aria-hidden="true"
+        >
+          <use href="/bc_79_OleksiiMazurenko984/assets/icons-DSJOWbPK.svg#icon-burger"></use>
+        </svg>
+      </button>
+    </nav>
+  </div>
+</header>
+
+<div class="mobile-menu" data-menu>
+  <div class="container">
+    <div class="mobile-menu-bar">
+      <a href="./index.html" class="logo">
+        <svg class="logo-company-icon" width="119" height="51">
+          <use href="/bc_79_OleksiiMazurenko984/assets/icons-DSJOWbPK.svg#icon-company-logo"></use>
+        </svg>
+      </a>
+
+      <button
+        type="button"
+        class="close-button"
+        aria-label="Close menu"
+        data-menu-close
+      >
+        <svg
+          class="close-button-icon"
+          width="48"
+          height="48"
+          aria-hidden="true"
+        >
+          <use href="/bc_79_OleksiiMazurenko984/assets/icons-DSJOWbPK.svg#icon-close"></use>
+        </svg>
+      </button>
+    </div>
+
+    <ul class="mobile-menu-list">
+      <li class="mobile-menu-item">
+        <a class="mobile-menu-link" href="#artists">Artists</a>
+      </li>
+      <li class="mobile-menu-item">
+        <a class="mobile-menu-link" href="#about-us">About Us</a>
+      </li>
+      <li class="mobile-menu-item">
+        <a class="mobile-menu-link" href="#feedback">Reviews</a>
+      </li>
+    </ul>
+  </div>
+</div>
+
+
+    <main>
+      <section class="hero" id="hero">
+  <div class="container hero-wrapper">
+    <div class="hero-description">
+      <h1 class="hero-title">Discover your next favorite artist today</h1>
+      <p class="hero-text">
+        Dive into a world of music discoveries with ArtistsHub – your personal
+        guide to the boundless universe of sound. Explore, filter, and learn
+        about your favorite artists all in one place.
+      </p>
+      <a href="#artists" class="hero-link">
+        <span>Explore Artists</span>
+        <svg class="explore-icon" width="24" height="24">
+          <use href="/bc_79_OleksiiMazurenko984/assets/icons-DSJOWbPK.svg#icon-right-arrow"></use>
+        </svg>
+      </a>
+    </div>
+    <div class="hero-gallery">
+      <div class="hero-gallery-column offset">
+        <div class="hero-gallery-img hero-gallery-img-1" role="img"></div>
+        <div class="hero-gallery-img hero-gallery-img-2" role="img"></div>
+        <div class="hero-gallery-img hero-gallery-img-3" role="img"></div>
+      </div>
+      <div class="hero-gallery-column">
+        <div class="hero-gallery-img hero-gallery-img-4" role="img"></div>
+        <div class="hero-gallery-img hero-gallery-img-5" role="img"></div>
+        <div class="hero-gallery-img hero-gallery-img-6" role="img"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+      <section class="artists" id="artists">
+  <div class="container">
+    <div class="artists-header">
+      <h2 class="artists-tagline">Artists</h2>
+      <h3 class="artists-title">Explore Your New Favorite Artists</h3>
+    </div>
+
+        <div class="artists-catalog-content">
+      <div class="filters-wrapper" data-filter-wrapper>
+        <div class="filters-controls">
+          <div class="filters-top">
+            <span class="filters-label">Filters</span>
+            <button
+              id="reset-btn"
+              type="reset"
+              form="artist-filters-form"
+              class="filters-reset-btn"
+            >
+              Reset
+            </button>
+          </div>
+
+          <button type="button" class="mobile-filter-btn" data-filter-btn>
+            Search and Filters
+            <svg class="icon-chevron" width="24" height="24">
+              <use href="/bc_79_OleksiiMazurenko984/assets/icons-DSJOWbPK.svg#icon-chevron-down"></use>
+            </svg>
+          </button>
+        </div>
+
+        <aside class="filters-sidebar">
+          <form id="artist-filters-form" class="filters-form">
+            <div class="search-container">
+              <svg id="search-btn" class="search-icon" width="24" height="24">
+                <use href="/bc_79_OleksiiMazurenko984/assets/icons-DSJOWbPK.svg#icon-search"></use>
+              </svg>
+              <input
+                id="search-input"
+                type="text"
+                name="search"
+                placeholder="Search"
+                class="search-field"
+              />
+            </div>
+
+            <details class="filter-details">
+              <summary class="filter-summary">
+                Sorting
+                <div class="chevron-wrapper">
+                  <svg class="icon-chevron icon-down" width="24" height="24">
+                    <use href="/bc_79_OleksiiMazurenko984/assets/icons-DSJOWbPK.svg#icon-chevron-down"></use>
+                  </svg>
+                  <svg class="icon-chevron icon-up" width="24" height="24">
+                    <use href="/bc_79_OleksiiMazurenko984/assets/icons-DSJOWbPK.svg#icon-chevron-up"></use>
+                  </svg>
+                </div>
+              </summary>
+
+              <div class="filter-content">
+                <ul class="filter-list">
+                  <li class="filter-item">
+                    <label class="filter-option">
+                      <input
+                        type="radio"
+                        name="sort"
+                        value=""
+                        checked
+                        class="filter-input-real"
+                      />
+                      <span class="filter-custom-text">Default</span>
+                    </label>
+                  </li>
+                  <li class="filter-item">
+                    <label class="filter-option">
+                      <input
+                        type="radio"
+                        name="sort"
+                        value="asc"
+                        class="filter-input-real"
+                      />
+                      <span class="filter-custom-text">A-Z</span>
+                    </label>
+                  </li>
+                  <li class="filter-item">
+                    <label class="filter-option">
+                      <input
+                        type="radio"
+                        name="sort"
+                        value="desc"
+                        class="filter-input-real"
+                      />
+                      <span class="filter-custom-text">Z-A</span>
+                    </label>
+                  </li>
+                </ul>
+              </div>
+            </details>
+
+            <details class="filter-details">
+              <summary class="filter-summary">
+                Genre
+                <div class="chevron-wrapper">
+                  <svg class="icon-chevron icon-down" width="24" height="24">
+                    <use href="/bc_79_OleksiiMazurenko984/assets/icons-DSJOWbPK.svg#icon-chevron-down"></use>
+                  </svg>
+                  <svg class="icon-chevron icon-up" width="24" height="24">
+                    <use href="/bc_79_OleksiiMazurenko984/assets/icons-DSJOWbPK.svg#icon-chevron-up"></use>
+                  </svg>
+                </div>
+              </summary>
+
+              <div class="filter-content scrollable">
+                <ul class="filter-list js-filter-genres">
+                  <li class="filter-item">
+                    <label class="filter-option">
+                      <input
+                        type="radio"
+                        name="genre"
+                        value=""
+                        checked
+                        class="filter-input-real"
+                      />
+                      <span class="filter-custom-text">All Genres</span>
+                    </label>
+                  </li>
+                </ul>
+              </div>
+            </details>
+          </form>
+        </aside>
+      </div>
+
+    <div class="artists-wrapper">
+      <ul class="artists-list"></ul>
+
+      <div class="loader artists-loader"></div>
+
+      <button type="button" class="artists-load-more">
+        <span>Load More</span>
+        <svg class="load-more-icon" width="24" height="24">
+          <use href="/bc_79_OleksiiMazurenko984/assets/icons-DSJOWbPK.svg#icon-down-arrow-alt"></use>
+        </svg>
+      </button>
+    </div>
+  </div>
+</section>
+
+      <section class="about-us-section" id="about-us">
+  <div class="container about-us-container">
+    <div class="about-image-wrapper">
+      <picture>
+        <source
+          media="(min-width: 1440px)"
+          type="image/webp"
+          srcset="/bc_79_OleksiiMazurenko984/assets/team_@1x_dt-KqhDve8T.webp 1x, /bc_79_OleksiiMazurenko984/assets/team_@2x_dt-tiOummex.webp 2x"
+        />
+        <source
+          media="(min-width: 1440px)"
+          type="image/jpeg"
+          srcset="/bc_79_OleksiiMazurenko984/assets/team_@1x_dt-Cyr6rGRH.jpg 1x, /bc_79_OleksiiMazurenko984/assets/team_@2x_dt-wbQEB_3M.jpg 2x"
+        />
+        <source
+          media="(min-width: 768px)"
+          type="image/webp"
+          srcset="/bc_79_OleksiiMazurenko984/assets/team_@1x_tb-CaRCnr7F.webp 1x, /bc_79_OleksiiMazurenko984/assets/team_@2x_tb-DxkZFCME.webp 2x"
+        />
+        <source
+          media="(min-width: 768px)"
+          type="image/jpeg"
+          srcset="/bc_79_OleksiiMazurenko984/assets/team_@1x_tb-BxLZfup_.jpg 1x, /bc_79_OleksiiMazurenko984/assets/team_@2x_tb-DWeIJa18.jpg 2x"
+        />
+        <source
+          type="image/webp"
+          srcset="/bc_79_OleksiiMazurenko984/assets/team_@1x_mb-C5G3s_Am.webp 1x, /bc_79_OleksiiMazurenko984/assets/team_@2x_mb-Dm8j-IT2.webp 2x"
+        />
+        <source
+          type="image/jpeg"
+          srcset="/bc_79_OleksiiMazurenko984/assets/team_@1x_mb-CEDDPMeS.jpg 1x, /bc_79_OleksiiMazurenko984/assets/team_@2x_mb-DurSpvx0.jpg 2x"
+        />
+        <img
+          class="about-us-image"
+          src="/bc_79_OleksiiMazurenko984/assets/team_@1x_mb-CEDDPMeS.jpg"
+          alt="The photo shows members of the ArtistsHub team"
+          loading="lazy"
+          width="288"
+          height="169"
+        />
+      </picture>
+    </div>
+
+    <div class="about-us-content">
+      <span class="about-icon-span">
+        <svg class="logo-icon" width="64" height="64">
+          <use href="/bc_79_OleksiiMazurenko984/assets/icons-DSJOWbPK.svg#icon-logo"></use>
+        </svg>
+      </span>
+      <h2 class="about-header">About ArtistsHub</h2>
+      <p class="about-text">
+        At ArtistsHub, our mission is to connect music lovers with the artists
+        they adore. We strive to create a vibrant community where discovering
+        new music is as enjoyable as listening to it.
+      </p>
+    </div>
+  </div>
+</section>
+
+      <section class="feedback" id="feedback">
+  <div class="container">
+    <h2 class="feedback-title visually-hidden">Feedbacks our visitors</h2>
+    <div class="loader feedback-loader"></div>
+    <div class="swiper feedback-swiper">
+      <ul class="swiper-wrapper"></ul>
+      <div
+        class="swiper-pagination custom-pagination"
+        aria-label="Slider pagination"
+      >
+        <button
+          type="button"
+          class="custom-bullet bullet-first"
+          aria-label="Go to first slide"
+        ></button>
+        <button
+          type="button"
+          class="custom-bullet bullet-middle"
+          aria-label="Go to middle slides"
+        ></button>
+        <button
+          type="button"
+          class="custom-bullet bullet-last"
+          aria-label="Go to last slide"
+        ></button>
+      </div>
+      <div class="swiper-button-prev">
+        <svg
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="M12.7069 17.293L8.41394 13H17.9999V11H8.41394L12.7069 6.70697L11.2929 5.29297L4.58594 12L11.2929 18.707L12.7069 17.293Z"
+            fill="white"
+          />
+        </svg>
+      </div>
+      <div class="swiper-button-next">
+        <svg
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="M11.293 17.293L12.707 18.707L19.414 12L12.707 5.29297L11.293 6.70697L15.586 11H6V13H15.586L11.293 17.293Z"
+            fill="white"
+          />
+        </svg>
+      </div>
+    </div>
+    <button type="button" class="btn-feedback-modal">Leave feedback</button>
+  </div>
+</section>
+
+    </main>
+
+    <footer class="footer">
+  <div class="footer-container">
+    <div class="footer-top">
+      <a href="./index.html" class="footer-logo-link">
+        <svg class="footer-logo-icon" width="32" height="32">
+          <use href="/bc_79_OleksiiMazurenko984/assets/icons-DSJOWbPK.svg#icon-logo"></use>
+        </svg>
+
+        <span class="footer-logo-text">Artists</span>
+
+        <svg class="footer-logo-full" width="119" height="51">
+          <use href="/bc_79_OleksiiMazurenko984/assets/icons-DSJOWbPK.svg#icon-company-logo"></use>
+        </svg>
+      </a>
+
+      <ul class="footer-nav">
+        <li><a href="#artists">Artists</a></li>
+        <li><a href="#about-us">About us</a></li>
+        <li><a href="#feedback">Reviews</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-bottom">
+      <p class="footer-copy">
+        &copy; 2025 ArtistsHub. All rights reserved.
+      </p>
+
+      <ul class="footer-socials">
+        <li>
+          <a
+            href="https://www.instagram.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg>
+              <use href="/bc_79_OleksiiMazurenko984/assets/icons-DSJOWbPK.svg#icon-instagram"></use>
+            </svg>
+          </a>
+        </li>
+
+        <li>
+          <a
+            href="https://www.facebook.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg>
+              <use href="/bc_79_OleksiiMazurenko984/assets/icons-DSJOWbPK.svg#icon-facebook"></use>
+            </svg>
+          </a>
+        </li>
+
+        <li>
+          <a
+            href="https://www.youtube.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg>
+              <use href="/bc_79_OleksiiMazurenko984/assets/icons-DSJOWbPK.svg#icon-youtube"></use>
+            </svg>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</footer>
+    <div class="modal">
+  <div class="artists-modal scrollable">
+    <button class="close-btn" type="button">
+      <svg class="close-image" width="32" height="32">
+        <use href="/bc_79_OleksiiMazurenko984/assets/icons-DSJOWbPK.svg#icon-modal-close"></use>
+      </svg>
+    </button>
+    <div class="loader modal-loader"></div>
+    <div class="js-artist-bio"></div>
+    <h2 class="sub-title-2">Albums</h2>
+    <ul class="albums-list js-artist-albums"></ul>
+  </div>
+</div>
+
+    <div class="backdrop">
+  <div class="modal-feedbacks">
+    <button class="btn-close-feedback" type="button">
+      <svg class="btn-close-icon" width="32" height="32" viewBox="0 0 11 11">
+        <use href="/bc_79_OleksiiMazurenko984/assets/icons-DSJOWbPK.svg#icon-modal-close"></use>
+      </svg>
+    </button>
+    <p class="modal-caption">Submit feedback</p>
+    <form class="modal-form" name="reviewForm" novalidate>
+      <div class="modal-form-field">
+        <label class="modal-form-label" for="user-name">Name</label>
+        <input
+          type="text"
+          class="modal-form-input"
+          id="user-name"
+          name="userName"
+          required
+          minlength="2"
+          placeholder="Emily"
+          pattern="^[A-Za-zА-Яа-яІіЇїЄєҐґ\s\.]{2,16}$"
+        />
+        <span class="text-error">Name is not the right length</span>
+      </div>
+      <div class="modal-form-field textarea-margin">
+        <label class="modal-form-label" for="user-comment">Message</label>
+        <textarea
+          class="modal-form-comment"
+          name="userComment"
+          id="user-comment"
+          placeholder="Type your message..."
+          required
+          minlength="10"
+          maxlength="512"
+        ></textarea>
+        <span class="text-error"> The text is not the right length</span>
+      </div>
+      <div class="star-rating-modal" id="rating">
+        <span class="star-modal" data-value="1">
+          <svg class="star-modal-svg" width="31" height="29">
+            <use href="/bc_79_OleksiiMazurenko984/assets/icons-DSJOWbPK.svg#icon-star"></use>
+          </svg>
+        </span>
+        <span class="star-modal" data-value="2">
+          <svg class="star-modal-svg" width="31" height="29">
+            <use href="/bc_79_OleksiiMazurenko984/assets/icons-DSJOWbPK.svg#icon-star"></use>
+          </svg>
+        </span>
+        <span class="star-modal" data-value="3">
+          <svg class="star-modal-svg" width="31" height="29">
+            <use href="/bc_79_OleksiiMazurenko984/assets/icons-DSJOWbPK.svg#icon-star"></use>
+          </svg>
+        </span>
+        <span class="star-modal" data-value="4">
+          <svg class="star-modal-svg" width="31" height="29">
+            <use href="/bc_79_OleksiiMazurenko984/assets/icons-DSJOWbPK.svg#icon-star"></use>
+          </svg>
+        </span>
+        <span class="star-modal" data-value="5">
+          <svg class="star-modal-svg" width="31" height="29">
+            <use href="/bc_79_OleksiiMazurenko984/assets/icons-DSJOWbPK.svg#icon-star"></use>
+          </svg>
+        </span>
+      </div>
+      <span class="text-error rating-error">Rate is required</span>
+      <button class="btn-modal-send" type="submit">Submit</button>
+    </form>
+  </div>
+</div>
+
+
+    <span class="loader"></span>
+
+  </body>
+</html>
